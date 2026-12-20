@@ -1,6 +1,6 @@
 # Ali Karaki
 
-I'm a software engineer at [E8Markets](https://e8markets.com). I work across the stack there: the trading platform's frontend, the website, backend services, and now our MCP server. Before E8 I was a lead engineer at [Workplaced](https://www.workplaced.com).
+I'm a software engineer at [E8Markets](https://e8markets.com). I work across the stack there: frontend, backend services, and now our MCP server. Before E8 I was a lead engineer at [Workplaced](https://www.workplaced.com).
 
 I've been doing this for six years, always remote, and I do some open source on the side.
 
